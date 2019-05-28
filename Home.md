@@ -41,3 +41,6 @@ Put some fish food granules into the drum, close it with the *cap* (pink) and at
 drum to the axle of the servo by pushing it against. Make sure the drum opening is pointed 
 upwards.
 
+Power up the MSP-EXP430G2 board by connecting the USB cable to the wall adaptor. The first 
+feeding will be after 20 seconds. The subsequent feedings will be on 24-hour intervals.
+
