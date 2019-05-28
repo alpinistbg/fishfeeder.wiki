@@ -61,3 +61,11 @@ upwards.
 Power up the MSP-EXP430G2 board by connecting the USB cable to the wall adapter. The first 
 feeding will be after 20 seconds. The subsequent feedings will be on 24-hour intervals.
 
+# Test
+
+Click on the picture to see the video.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=y6T0vM37KqI
+" target="_blank"><img src="http://img.youtube.com/vi/y6T0vM37KqI/0.jpg" 
+alt="Test" width="240" height="180" border="10" /></a>
+
