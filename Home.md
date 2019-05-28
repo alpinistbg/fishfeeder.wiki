@@ -28,6 +28,13 @@ The Energia should compile and upload the binary. Disconnect the kit after downl
 
 # Mechanical
 
+Print the STL files from the **stl** folder:
+  - cap.stl
+  - drum.stl
+  - stand.stl
+  - stand2.stl
+  - brackets.stl
+
 The following diagram shows the assembly:
 
 ![Exploded](https://github.com/alpinistbg/fishfeeder/blob/master/snapshot01.png)
