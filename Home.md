@@ -21,6 +21,23 @@ P2.1 o---------------------------*------------------o Servo PWM
 </pre>
 
 # Mechanical
-The servo lever part must be hot-glued to the cylindrical container as shown.
 
-![](snapshot01.png)
+The following diagram shows the assembly:
+
+![Exploded](https://github.com/alpinistbg/fishfeeder/blob/master/snapshot01.png)
+
+The parts named *stand* (lime) and *stand2* (blue) must be glued together. Then the
+servo must be attached with the help of 4 miniature screws through the *brackets* (cyan) 
+to the back of the *stand2* (blue).
+
+Attach the leg of the *stand2* (blue) on suitable place above the water in the fish tank,
+make sure there is an opening for the food to salt down.
+
+The servo lever (comes together with the servo motor) must be hot-glued to the centre of 
+the back side of the *drum* (magenta) container as shown. In that way the drum can be 
+easily attached or detached from the axle of the servo.
+
+Put some fish food granules into the drum, close it with the *cap* (pink) and attach the 
+drum to the axle of the servo by pushing it against. Make sure the drum opening is pointed 
+upwards.
+
