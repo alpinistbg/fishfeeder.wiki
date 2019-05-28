@@ -50,6 +50,8 @@ The servo lever (comes together with the servo motor) must be hot-glued to the c
 the back side of the *drum* (magenta) container as shown. In that way the drum can be 
 easily attached or detached from the axle of the servo.
 
+![Exploded](https://github.com/alpinistbg/fishfeeder/blob/master/img/drum_arm.jpg)
+
 Put some fish food granules into the drum, close it with the *cap* (pink) and attach the 
 drum to the axle of the servo by pushing it against. Make sure the drum opening is pointed 
 upwards.
