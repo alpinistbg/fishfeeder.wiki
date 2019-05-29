@@ -1,6 +1,3 @@
-
-# Mechanical
-
 Print the STL files from the **stl** folder:
   - cap.stl
   - drum.stl
