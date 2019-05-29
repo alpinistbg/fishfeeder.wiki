@@ -19,5 +19,5 @@ P2.1 o---------------------------*------------------o Servo PWM
 
 The location of the TP1, TP3, P2.1 on MSP-EXP430G2 board is as shown:
 
-![Exploded](https://github.com/alpinistbg/fishfeeder/blob/master/wiring.png)
+![Exploded](https://github.com/alpinistbg/fishfeeder/blob/master/img/wiring.png)
 
