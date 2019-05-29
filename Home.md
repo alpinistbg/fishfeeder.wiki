@@ -1,5 +1,6 @@
 Welcome to the fishfeeder wiki!
 
+[[Wiring]]
 # Wiring
 The wiring of the servo motor must be as shown on the following diagram. 
 The TP1 (EZ_VBUS) and TP3 (GND) are located near the USB connector of the
