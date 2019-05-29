@@ -1,31 +1,7 @@
 Welcome to the fishfeeder wiki!
 
 [[Wiring]]
-# Wiring
-The wiring of the servo motor must be as shown on the following diagram. 
-The TP1 (EZ_VBUS) and TP3 (GND) are located near the USB connector of the
-EXP430G2 board. The P2.1 is the 9-th pin of the J1 connector. A 1K resistor 
-must be soldered between the Servo +5V and PWM wires. 
- 
-<pre>
- TP1 o---------------------------*------------------o Servo +5V
-                                 |
-                                +++
-                                | |
-                                | | 1K Resistor
-                                | |
-                                +++
-                                 |
-P2.1 o---------------------------*------------------o Servo PWM
-
- TP3 o----------------------------------------------o Servo -
-</pre>
-
-# Firmware upload
-
-Load the source into Energia with *File/Open* and choosing the file **fishfeeder.ino**. 
-Connect the MSP-EXP430G2 kit to the USB port of the computer and press the *Upload* button.
-The Energia should compile and upload the binary. Disconnect the kit after downloading.
+[[Firmware upload]]
 
 # Mechanical
 
