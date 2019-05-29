@@ -1,4 +1,6 @@
-Welcome to the fishfeeder wiki!
+Please select a page.
+
+[[Dosing principle]]
 
 [[Wiring]]
 
